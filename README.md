@@ -9,6 +9,7 @@ the Digital Egypt Pioneers Initiative (DEPI).
 - Variables and Data Types
 - Conditions (if/else)
 - Loops
+- Methods and basic Object-Oriented Programming (OOP) concepts
 - Basic problem solving
 
 ## Purpose
